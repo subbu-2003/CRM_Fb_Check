@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "esnext",
+
+    "allowJs": true,              // ✅ مهم: allows JSX files
+    "checkJs": false,             // optional (don’t type-check JS)
+
+    "jsx": "react-jsx",
+    "esModuleInterop": true,
+
+    "strict": false,              // easier while learning
+    "skipLibCheck": true,
+
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+
+    "isolatedModules": true,
+    "noEmit": true
+  },
+
+  "include": ["src"]
+}

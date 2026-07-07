@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {
+      "route": "/assets/*",
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/models/*",
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/images/*",
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/*.json",
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/*.xlsx",
+      "allowedRoles": ["anonymous"]
+    },
+    {
+      "route": "/*.csv",
+      "allowedRoles": ["anonymous"]
+    }
+  ],
+
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/assets/*",
+      "/models/*",
+      "/images/*",
+      "/favicon.ico",
+      "/*.css",
+      "/*.js",
+      "/*.json",
+      "/*.xlsx",
+      "/*.csv"
+    ]
+  },
+
+  "mimeTypes": {
+    ".json": "application/json",
+    ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    ".csv": "text/csv"
+  }
+}
